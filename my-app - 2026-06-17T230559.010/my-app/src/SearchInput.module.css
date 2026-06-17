@@ -1,0 +1,11 @@
+.wrapper {
+  max-width: 420px;
+  margin: 0 auto 32px;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 8px;
+}

@@ -1,0 +1,60 @@
+.card {
+  max-width: 420px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.city {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.icon {
+  font-size: 64px;
+  margin: 16px 0;
+}
+
+.temp {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.description {
+  color: #888;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.wind {
+  font-size: 14px;
+  color: #888;
+}
+
+.forecast {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 20px;
+}
+
+.forecastDay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: #888;
+}
+
+.forecastTemp {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+  margin-top: 4px;
+}
